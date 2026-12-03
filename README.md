@@ -17,3 +17,6 @@ Invoice data is stored locally in the browser on each device. It is not synced b
 
 ## Deploy
 GitHub Pages can publish the repository root. The workflow in `.github/workflows/deploy.yml` deploys on pushes to `main` after Pages is enabled in repository settings.
+
+
+<!-- GitHub Pages deployment refresh -->
