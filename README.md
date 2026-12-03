@@ -1,0 +1,19 @@
+# Invoice Dues Manager
+
+Installable, mobile-friendly invoice and dues tracker (PWA).
+
+## Features
+- Multiple separate person/account summaries
+- Date-wise invoice entries
+- Custom dues percentage per account
+- Optional previous dues and advance deposit
+- Balance calculation: (Gross Total × Dues %) + Previous Dues − Advance
+- Delete individual invoices, delete accounts, and reset all data
+- Separate CSV and printable PDF exports
+- Offline caching after first successful load
+
+## Privacy
+Invoice data is stored locally in the browser on each device. It is not synced between devices. Do not put real invoice or customer data into the public repository.
+
+## Deploy
+GitHub Pages can publish the repository root. The workflow in `.github/workflows/deploy.yml` deploys on pushes to `main` after Pages is enabled in repository settings.
