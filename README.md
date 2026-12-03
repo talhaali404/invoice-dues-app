@@ -5,9 +5,9 @@ Installable, mobile-friendly invoice and dues tracker (PWA).
 ## Features
 - Multiple separate person/account summaries
 - Date-wise invoice entries
-- Custom dues percentage per account
+- Custom dues percentage per invoice
 - Optional previous dues and advance deposit
-- Balance calculation: (Gross Total × Dues %) + Previous Dues − Advance
+- Invoice-wise dues calculation; balance: Previous Dues − Advance
 - Delete individual invoices, delete accounts, and reset all data
 - Separate CSV and printable PDF exports
 - Offline caching after first successful load
@@ -20,3 +20,9 @@ GitHub Pages can publish the repository root. The workflow in `.github/workflows
 
 
 <!-- GitHub Pages deployment refresh -->
+
+
+## Copyright & Usage Rights
+© 2026 Syed Talha Ali. All rights reserved.
+
+This project and its source code are proprietary. No one may copy, modify, redistribute, republish, or use this project commercially without prior written permission from the copyright owner, except where applicable law permits otherwise.
