@@ -1,4 +1,4 @@
-const CACHE = 'invoice-dues-pwa-v2';
+const CACHE = 'invoice-dues-pwa-v3';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon.svg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)));
