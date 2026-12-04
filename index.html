@@ -418,11 +418,17 @@ doc.text('Period: '+(month==='all'?'All Months':monthLabel(month)),pageW-14,y,{a
 y+=7;doc.setDrawColor(220,229,232);doc.setLineWidth(0.35);doc.line(14,y,pageW-14,y);y+=7;
 // Invoice table
 const headers=['#','Invoice Date','Invoice No.','Gross Amount (Rs.)','Dues %','Dues Amount (Rs.)'];
-const widths=[15,38,42,57,32,65], rowH=10;
+const widths=[15,38,42,57,32,65], rowH=15;
 let x0=14,x=x0;
-doc.setFillColor(...navy);doc.setDrawColor(...navy);doc.setTextColor(255,255,255);
-doc.setFont('helvetica','bold');doc.setFontSize(9);
-headers.forEach((h,j)=>{doc.roundedRect(x,y,widths[j],rowH,0.8,0.8,'F');doc.text(h,x+widths[j]/2,y+6.5,{align:'center'});x+=widths[j];});
+const tableW=widths.reduce((a,b)=>a+b,0);
+doc.setFillColor(...navy);doc.setDrawColor(...navy);doc.rect(x0,y,tableW,rowH,'F');
+doc.setTextColor(255,255,255);doc.setFont('helvetica','bold');doc.setFontSize(8.5);
+headers.forEach((h,j)=>{
+  if(j>0){doc.setDrawColor(255,255,255);doc.setLineWidth(0.25);doc.line(x,y+2,x,y+rowH-2);}
+  const lines=doc.splitTextToSize(h,widths[j]-3);
+  doc.text(lines,x+widths[j]/2,y+(lines.length>1?5.5:9.5),{align:'center'});
+  x+=widths[j];
+});
 y+=rowH;doc.setFont('helvetica','normal');doc.setFontSize(9);
 rows.forEach((r,i)=>{
   if(y>178){doc.addPage();y=22;}
