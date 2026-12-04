@@ -243,6 +243,78 @@ table{width:100%;max-width:100%}
  #mchAuthCard{padding:20px!important}
 }
 </style>
+
+<style id="mch-mobile-ui-v2">
+/* Mobile-first layout refinement */
+@media (max-width: 650px) {
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 112px; }
+  body { font-size: 14px; line-height: 1.45; overflow-x: hidden; }
+  .wrap { display:block!important; width:100%!important; min-width:0!important; }
+  .app-sidebar {
+    position:sticky!important; top:0!important; height:auto!important; width:100%!important;
+    padding:9px 10px 8px!important; z-index:100!important;
+    box-shadow:0 5px 18px rgba(10,35,55,.16)!important;
+  }
+  .brand-mark { display:flex!important; align-items:center; gap:9px!important; padding:0 4px 8px!important; }
+  .brand-icon { width:34px!important; height:34px!important; border-radius:10px!important; flex:0 0 34px; }
+  .brand-mark strong { font-size:13px!important; letter-spacing:.4px!important; }
+  .brand-mark small { font-size:10px!important; margin-top:1px!important; }
+  .side-nav {
+    display:flex!important; flex-wrap:nowrap!important; overflow-x:auto!important; overflow-y:hidden!important;
+    gap:6px!important; padding:2px 0 3px!important; margin:0!important;
+    -webkit-overflow-scrolling:touch; scrollbar-width:none;
+  }
+  .side-nav::-webkit-scrollbar { display:none; }
+  .side-nav a {
+    flex:0 0 auto!important; white-space:nowrap!important; min-height:36px;
+    padding:8px 11px!important; border-radius:9px!important; font-size:11px!important;
+  }
+  .side-nav a span { font-size:14px!important; }
+  .app-content { width:100%!important; max-width:none!important; padding:12px 10px 34px!important; margin:0!important; }
+  #mchAccountBar {
+    position:relative!important; padding:9px 10px!important; gap:7px!important;
+    justify-content:space-between!important; font-size:11px!important;
+  }
+  #mchAccountBar button { padding:8px 10px!important; font-size:11px!important; }
+  .app-content>header { padding:16px 15px!important; border-radius:13px!important; margin-bottom:12px!important; }
+  .app-content>header h1 { font-size:18px!important; line-height:1.25!important; }
+  .app-content>header p { font-size:11px!important; line-height:1.4!important; }
+  .app-content .card { padding:13px!important; border-radius:12px!important; margin-bottom:10px!important; }
+  .app-content h2 { font-size:14px!important; margin-bottom:10px!important; }
+  .grid { display:grid!important; grid-template-columns:minmax(0,1fr)!important; gap:10px!important; }
+  .app-content label { font-size:11px!important; margin-bottom:5px!important; }
+  .app-content input,.app-content select {
+    width:100%!important; min-width:0!important; min-height:43px!important;
+    padding:10px 11px!important; font-size:16px!important; border-radius:9px!important;
+  }
+  .actions,.profile-actions { display:grid!important; grid-template-columns:repeat(2,minmax(0,1fr))!important; gap:8px!important; }
+  .app-content button { min-height:40px!important; padding:9px 10px!important; font-size:12px!important; white-space:normal!important; }
+  .totals,.metric-grid,.profile-stats { grid-template-columns:repeat(2,minmax(0,1fr))!important; gap:7px!important; }
+  .totals div,.metric,.profile-stat { min-width:0!important; padding:9px!important; overflow-wrap:anywhere; }
+  .totals b,.metric strong,.profile-stat b { font-size:13px!important; overflow-wrap:anywhere; }
+  .analytics-grid { grid-template-columns:minmax(0,1fr)!important; gap:9px!important; }
+  .analytics-card { min-width:0!important; padding:10px!important; }
+  .filter-bar { display:grid!important; grid-template-columns:minmax(0,1fr)!important; gap:8px!important; }
+  .filter-bar>* , .filter-bar input:first-child { width:100%!important; min-width:0!important; }
+  /* Keep wide invoice registers usable without shrinking text to unreadable sizes. */
+  .app-content table { min-width:650px; width:100%; }
+  .app-content .profile-table { min-width:560px; }
+  #history>div[style*="overflow"], #history .table-wrap,
+  .app-content .table-responsive, .app-content .profile-view>div[style*="overflow"] {
+    max-width:100%!important; overflow-x:auto!important; -webkit-overflow-scrolling:touch;
+  }
+  #monthlyPreview { max-height:280px!important; }
+  #summaries #accounts { max-height:340px!important; }
+  #mchDownloadToast { left:10px!important; right:10px!important; bottom:12px!important; max-width:none!important; }
+}
+@media (max-width: 380px) {
+  .app-content { padding-left:8px!important; padding-right:8px!important; }
+  .actions,.profile-actions { grid-template-columns:minmax(0,1fr)!important; }
+  .side-nav a { padding:7px 9px!important; }
+  .metric strong { font-size:14px!important; }
+}
+</style>
+
 </head><body class="mch-auth-locked">
 <div id="mchAuthGate">
  <section id="mchAuthCard">
