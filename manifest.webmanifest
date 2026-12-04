@@ -1,13 +1,9 @@
 {
-  "name": "Invoice Dues Manager",
-  "short_name": "Invoice Dues",
-  "description": "Offline invoice and dues manager with separate account summaries.",
-  "start_url": "./index.html",
-  "scope": "./",
+  "name": "MCH Invoice Manager",
+  "short_name": "MCH Invoice",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#f3f6fb",
   "theme_color": "#173f67",
-  "icons": [
-    {"src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
-  ]
+  "description": "Private MCH invoices and dues"
 }
