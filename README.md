@@ -1,3 +1,5 @@
+![Invoice Dues Manager project banner](assets/project-banner.svg)
+
 # Invoice Dues Manager
 
 ![PWA](https://img.shields.io/badge/App-Progressive%20Web%20App-5A0FC8)
